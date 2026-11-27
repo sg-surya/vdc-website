@@ -1,0 +1,26 @@
+/* Use Google Fonts CDN so missing local font files don't break typography. */
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,100..900;1,100..900&family=Noto+Serif+Devanagari:wght@400&display=swap');
+
+/* Keep the self-hosted @font-face as a fallback if files are added later. */
+@font-face {
+  font-family: 'Instrument Serif';
+  src: local('Instrument Serif');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter Tight';
+  src: local('Inter Tight');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  src: local('Noto Serif Devanagari');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
+}
